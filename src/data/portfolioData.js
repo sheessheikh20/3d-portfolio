@@ -46,15 +46,37 @@ export const COMPETENCIES = [
 
 export const PROJECTS = [
   {
-    id: 'college-pro',
-    title: 'CollegePro System',
-    subtitle: 'College Management Platform',
+    id: 'medilink',
+    title: 'MediLink',
+    subtitle: 'Smart Pharmacy & Healthcare Platform',
     description:
-      'A responsive college management system built with HTML5, CSS3, and Vanilla JavaScript featuring clean dashboards and student/admin workflows.',
-    tags: ['JavaScript', 'HTML5', 'CSS3'],
-    github: 'https://github.com/sheessheikh20/college-pro-system',
-    live: 'https://sheessheikh20.github.io/college-pro-system/',
+      'Full-stack smart pharmacy and healthcare management platform built with Java Spring Boot, React, TypeScript, PostgreSQL, and Redis.',
+    tags: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'Redis'],
+    github: 'https://github.com/sheessheikh20/MediLink',
+    live: null,
     accent: '#38bdf8',
+  },
+  {
+    id: 'truth-lens',
+    title: 'TruthLens',
+    subtitle: 'Digital Evidence Forensics Platform',
+    description:
+      'Digital evidence forensics and verification platform built with Python, FastAPI, React, and TypeScript.',
+    tags: ['Python', 'FastAPI', 'React', 'TypeScript'],
+    github: 'https://github.com/sheessheikh20/truth-lens',
+    live: null,
+    accent: '#34d399',
+  },
+  {
+    id: 'swiftride',
+    title: 'SwiftRide',
+    subtitle: 'Intercity Transit & Bus Booking',
+    description:
+      'Intercity transit and bus booking web application built with Next.js, React, and Tailwind CSS.',
+    tags: ['Next.js', 'React', 'Tailwind CSS'],
+    github: 'https://github.com/sheessheikh20/SwiftRide',
+    live: null,
+    accent: '#818cf8',
   },
   {
     id: 'exam-pro',
@@ -65,7 +87,7 @@ export const PROJECTS = [
     tags: ['JavaScript', 'HTML5', 'CSS3'],
     github: 'https://github.com/sheessheikh20/exam-pro-system',
     live: 'https://sheessheikh20.github.io/exam-pro-system/',
-    accent: '#818cf8',
+    accent: '#f472b6',
   },
   {
     id: 'document-qa',
@@ -76,38 +98,16 @@ export const PROJECTS = [
     tags: ['Python', 'NLP', 'AI'],
     github: 'https://github.com/sheessheikh20/document-qa-assistant',
     live: null,
-    accent: '#34d399',
-  },
-  {
-    id: 'sms-spam',
-    title: 'SMS Spam Detector',
-    subtitle: 'Machine Learning Classifier',
-    description:
-      'Real-time SMS spam detection system powered by TF-IDF vectorization, Multinomial Naive Bayes, Python, Flask, and Bootstrap 5.',
-    tags: ['Python', 'Flask', 'Scikit-Learn', 'Bootstrap 5'],
-    github: 'https://github.com/sheessheikh20/sms-spam-detector',
-    live: null,
-    accent: '#f472b6',
-  },
-  {
-    id: 'interncircle',
-    title: 'InternCircle Fullstack',
-    subtitle: 'Full-Stack Web Projects',
-    description:
-      'A collection of full-stack web development projects built during the InternCircle engineering program.',
-    tags: ['Fullstack', 'CSS', 'JavaScript'],
-    github: 'https://github.com/sheessheikh20/interncircle',
-    live: null,
     accent: '#fbbf24',
   },
   {
-    id: 'yuvaintern',
-    title: 'YuvaIntern Web Dev',
-    subtitle: 'Winter Internship Showcase',
+    id: 'caffyo',
+    title: 'CAFFYO by Zauq',
+    subtitle: 'Nagpur Artisanal Coffee',
     description:
-      'Four weeks of progressive frontend and responsive web engineering deliverables completed for YuvaIntern.',
-    tags: ['HTML5', 'CSS3', 'Responsive UI'],
-    github: 'https://github.com/sheessheikh20/yuvaintern',
+      'Modern web storefront and brand experience for CAFFYO by Zauq — Nagpur Artisanal Coffee.',
+    tags: ['JavaScript', 'Web UI', 'Responsive'],
+    github: 'https://github.com/sheessheikh20/caffyo',
     live: null,
     accent: '#a78bfa',
   },
