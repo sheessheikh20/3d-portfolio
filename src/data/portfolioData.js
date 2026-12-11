@@ -79,14 +79,14 @@ export const PROJECTS = [
     accent: '#818cf8',
   },
   {
-    id: 'exam-pro',
-    title: 'ExamPro System',
-    subtitle: 'Examination Management Platform',
+    id: '3d-portfolio',
+    title: 'Interactive 3D Portfolio',
+    subtitle: 'WebGL Developer Showcase',
     description:
-      'A responsive examination management system designed to streamline exam scheduling, student records, and result tracking.',
-    tags: ['JavaScript', 'HTML5', 'CSS3'],
-    github: 'https://github.com/sheessheikh20/exam-pro-system',
-    live: 'https://sheessheikh20.github.io/exam-pro-system/',
+      'Interactive 3D developer portfolio built with React, Vite, and Three.js featuring pointer-reactive geometry and starfield.',
+    tags: ['React', 'Three.js', 'WebGL', 'Vite'],
+    github: 'https://github.com/sheessheikh20/3d-portfolio',
+    live: 'https://mohammadshees.vercel.app',
     accent: '#f472b6',
   },
   {
