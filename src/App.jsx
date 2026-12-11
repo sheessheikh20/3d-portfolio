@@ -6,12 +6,13 @@ import {
   Copy,
   Github,
   Layers,
+  Linkedin,
   Mail,
   Sparkles,
   Terminal,
 } from 'lucide-react'
 import Scene3D from './components/Scene3D'
-import { PROFILE, PROJECTS, SKILLS } from './data/portfolioData'
+import { COMPETENCIES, PROFILE, PROJECTS, SKILL_GROUPS } from './data/portfolioData'
 
 function TiltCard({ children, accent }) {
   const [transform, setTransform] = useState('')
@@ -110,6 +111,15 @@ export default function App() {
               <Github size={18} />
               <span>@{PROFILE.handle}</span>
             </a>
+            <a
+              href={PROFILE.linkedin}
+              target="_blank"
+              rel="noreferrer"
+              className="btn-secondary"
+            >
+              <Linkedin size={18} />
+              <span>LinkedIn</span>
+            </a>
           </div>
         </section>
 
@@ -144,15 +154,31 @@ export default function App() {
             <div className="glass-panel">
               <h3 className="panel-title">
                 <Layers size={18} />
-                <span>Core Technologies</span>
+                <span>Skills &amp; Tech Stack</span>
               </h3>
-              <div className="skills-grid">
-                {SKILLS.map((skill) => (
-                  <div key={skill.name} className="skill-pill">
-                    <span className="skill-name">{skill.name}</span>
-                    <span className="skill-cat">{skill.category}</span>
+              <div className="skill-groups">
+                {SKILL_GROUPS.map((group) => (
+                  <div key={group.title} className="skill-group">
+                    <span className="skill-group-title">{group.title}</span>
+                    <div className="skill-chips">
+                      {group.items.map((item) => (
+                        <span key={item} className="skill-chip">
+                          {item}
+                        </span>
+                      ))}
+                    </div>
                   </div>
                 ))}
+              </div>
+              <div className="competencies-block">
+                <span className="skill-group-title">Core Competencies</span>
+                <div className="skill-chips">
+                  {COMPETENCIES.map((item) => (
+                    <span key={item} className="skill-chip skill-chip-muted">
+                      {item}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
           </div>

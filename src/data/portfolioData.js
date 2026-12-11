@@ -6,18 +6,42 @@ export const PROFILE = {
     'Building fast, responsive web applications and practical machine learning systems.',
   email: 'sheessheikh20@gmail.com',
   github: 'https://github.com/sheessheikh20',
+  linkedin: 'https://www.linkedin.com/in/mohammadshees/',
   bio: 'I am a software developer focused on crafting clean, intuitive user interfaces and intelligent backend systems. From full-stack web platforms to NLP-powered Python applications, I love turning ideas into live, interactive products.',
 }
 
-export const SKILLS = [
-  { name: 'JavaScript (ES6+)', category: 'Frontend' },
-  { name: 'React & Vite', category: 'Frontend' },
-  { name: 'Three.js / WebGL', category: '3D & UI' },
-  { name: 'HTML5 & CSS3', category: 'Frontend' },
-  { name: 'Python & Flask', category: 'Backend / AI' },
-  { name: 'Machine Learning (NLP)', category: 'AI / ML' },
-  { name: 'Bootstrap 5', category: 'UI' },
-  { name: 'Git & GitHub', category: 'Tools' },
+export const SKILL_GROUPS = [
+  {
+    title: 'Languages',
+    items: ['JavaScript', 'Python', 'Java', 'C++', 'C', 'SQL', 'HTML5', 'CSS3'],
+  },
+  {
+    title: 'Frameworks',
+    items: [
+      'Tailwind CSS',
+      'Bootstrap',
+      'Pandas',
+      'JavaServer Pages (JSP)',
+      'Servlets',
+      'JDBC',
+    ],
+  },
+  {
+    title: 'Platforms',
+    items: ['MySQL', 'GitHub', 'Relational Databases'],
+  },
+  {
+    title: 'Tools',
+    items: ['Git', 'Android Studio', 'Data Visualization'],
+  },
+]
+
+export const COMPETENCIES = [
+  'Full-Stack Development',
+  'Back-End Web Development',
+  'Artificial Intelligence (AI)',
+  'Object-Oriented Programming (OOP)',
+  'Software Development',
 ]
 
 export const PROJECTS = [
